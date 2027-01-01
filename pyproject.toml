@@ -21,11 +21,9 @@ dependencies = []
 Repository = "https://github.com/vedicreader/muhurtha"
 Documentation = "https://vedicreader.github.io/muhurtha/"
 
-[project.entry-points.nbdev]
+
+[project.entry-points.fastship]
 muhurtha = "muhurtha._modidx:d"
-
-[tool.nbdev]
-
 [tool.hatch.build.targets.wheel]
 packages = ["muhurtha"]
 
@@ -34,3 +32,13 @@ include = ["/muhurtha", "/README.md", "/pyproject.toml"]
 
 [tool.hatch.version]
 path = "muhurtha/__init__.py"
+
+[tool.fastship]
+ship-path = "nbs"
+math = "dollars"
+title = "muhurtha"
+site-url = "https://vedicreader.github.io/muhurtha"
+description = "calculate muhurtha for jyotisha and panchanga"
+open-graph = true
+twitter-card = true
+toc = true
